@@ -1,9 +1,9 @@
 'use client'
 
+import { cn } from '@/lib/utils'
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { cn } from '../lib/utils'
 import React from 'react'
 
 const Header = () => {
@@ -17,11 +17,11 @@ const Header = () => {
         </Link>
 
         <nav>
-          <Link href={'/'} className={cn('nav-link', {'is-active' : pathname === '/' , 'is-home' : true })}>Home</Link>
+          <Link href={'/'} className={cn('nav-link', {'is-ctive' : pathname === '/' , 'is-home' : true })}>Home</Link>
 
           <p>Search Modal</p>
 
-          <Link href={'/coins'} className={cn('nav-link', {'is-active': pathname === '/coins'})}> All Coins</Link>
+          <Link href={'/coins'} className={cn('nav-link', {'is-active' : pathname === '/coins'})}> All Coins</Link>
         </nav>
       </div>
     </header>
